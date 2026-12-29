@@ -3,49 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://tinythumbs.blog; script-src 'self' https://tinythumbs.blog; style-src 'self' https://tinythumbs.blog 'unsafe-inline'; base-uri 'none'; form-action https://github.com; object-src 'none'; img-src 'self' https://tinythumbs.blog https: data:; connect-src 'self' https://tinythumbs.blog https://raw.githubusercontent.com https://oarsrcmxwwdxeawkiidq.supabase.co">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://tinythumbs.blog; script-src 'self' https://tinythumbs.blog https://www.youtube.com/iframe_api https://www.youtube.com/s/player/; style-src 'self' https://tinythumbs.blog 'unsafe-inline'; base-uri 'none'; form-action https://github.com; object-src 'none'; frame-src https://www.youtube.com; img-src 'self' https: data:; connect-src 'self' https://tinythumbs.blog https://api.github.com https://raw.githubusercontent.com https://oarsrcmxwwdxeawkiidq.supabase.co">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101019">
-  <title>TinyThumbs · Owner sign-in</title>
+  <meta name="theme-color" content="#7e007b">
+  <title>Tinythumbs · Owner sign-in</title>
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <style>
-    #access{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px;background:linear-gradient(0deg,#0c0c16f5,#111122a8),url(https://tinythumbs.blog/assets/dusk.webp) center/cover}
-    #access article{width:min(100%,395px);background:#141520f7;border:1px solid #39364e;box-shadow:0 24px 70px #06051266;border-radius:22px;padding:clamp(24px,6vw,40px);color:#f6f6fb}
-    #access .logo{display:inline-flex;color:#fff}
-    #access h1{margin:36px 0 10px;font-size:29px;line-height:1.12;letter-spacing:-1.1px}
-    #access p{font-size:15px;color:#bbbacc;line-height:1.55}
-    #owner-login{width:100%;margin:26px 0 20px;min-height:47px;font-size:15px;gap:10px}
-    #access .back{display:block;text-align:center;font-weight:650;font-size:14px;color:#c2acff}
-    #access .back:hover{text-decoration:underline}
-  </style>
-  <link rel="icon" href="https://tinythumbs.blog/assets/tiny.svg">
+  <link rel="icon" href="https://tinythumbs.blog/assets/gamepad.svg">
   <link rel="preload" href="https://tinythumbs.blog/assets/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="https://tinythumbs.blog/assets/dusk.webp" as="image">
-  <link rel="stylesheet" href="https://tinythumbs.blog/style.css?v=history1">
-  <script src="https://tinythumbs.blog/assets/icons.js" defer></script>
-  <script type="module" src="https://tinythumbs.blog/app.js?v=history1"></script>
+  <link rel="preload" href="https://tinythumbs.blog/assets/dogicapixel.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="https://tinythumbs.blog/assets/dogicapixelbold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="https://tinythumbs.blog/style.css?v=feedlinks1-home7masked-photos6-products5-saved1-thumb1-contact2-shots1-dual3-videos1-highlights1">
+  <script type="module" src="https://tinythumbs.blog/app.js?v=admin4779c83-resume3-home12minis-community15-mail3-shots1-resend1-dual4-videos1-highlights2"></script>
+  <style>
+    #access{height:100vh;height:100dvh;overflow:auto;display:grid;place-items:center;padding:16px;background:var(--purple)}
+    #access article{width:min(100%,438px);background:var(--bg);padding:4px;box-shadow:var(--raised),var(--desk-shadow)}
+    #access .logo img{image-rendering:pixelated}
+    #access .titlebar a{display:grid;place-items:center;width:24px;height:23px;background:var(--bg);box-shadow:var(--raised);color:var(--fg)}
+    #access .titlebar .icon{filter:drop-shadow(1px 0 currentColor)}
+    #access .titlebar a:active{box-shadow:var(--inset)}
+    #access .titlebar a:focus-visible{outline-offset:-4px}
+    #access .login-body{margin:8px 4px 4px;box-shadow:var(--raised);background:var(--panel);padding:clamp(18px,5vw,28px)}
+    #access h1{font-size:clamp(16px,4vw,21px);margin-bottom:12px}
+    #access p{line-height:1.55;font-size:15px;color:var(--sub)}
+    #access .actions{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+    #access .btn{min-height:38px}
+    @media(max-width:420px){#access .btn{width:100%}}
+  </style>
 </head>
 <body>
 <main id="access">
-  <article>
-    <a class="logo" href="https://tinythumbs.blog/"><img src="https://tinythumbs.blog/assets/tiny.svg" width="41" height="41" alt=""><span>Tiny<b>Thumbs</b></span></a>
-    <h1>Catalog editor</h1>
-    <p>Sign in with the owner’s GitHub account to manage handhelds, reviews, publishers, shopping sources and Info pages.</p>
-    <button id="owner-login" class="btn primary" data-action="login" type="button" disabled>Sign in with GitHub</button>
-    <noscript>Enable JavaScript to sign in.</noscript>
-    <a class="back" href="https://tinythumbs.blog/">← Back to the public catalog</a>
+  <article aria-labelledby="editor-heading">
+    <header class="titlebar">
+      <strong class="logo"><img src="https://tinythumbs.blog/assets/gamepad.svg" width="24" height="24" alt="">Tinythumbs</strong>
+      <!-- Close mark from the PIXX Pixel Icon Pack, CC BY 4.0. See https://tinythumbs.blog/#info for credits. -->
+      <a href="https://tinythumbs.blog/" aria-label="Close and return to the public catalog" title="Close"><svg class="icon" width="16" height="16" viewBox="1 1 16 16" fill="currentColor" aria-hidden="true"><path d="M4 5h1v1h-1zM10 5h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM7 8h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM5 10h1v1h-1zM9 10h1v1h-1zM4 11h1v1h-1zM10 11h1v1h-1z"/></svg></a>
+    </header>
+    <div class="login-body">
+      <h1 id="editor-heading">Catalog editor</h1>
+      <p>Sign in with the owner’s GitHub account to manage handhelds, home consoles, reviews, sources and Info pages.</p>
+      <div class="actions">
+        <a class="btn" href="https://tinythumbs.blog/">Public catalog</a>
+        <button id="owner-login" class="btn primary" data-action="login" type="button" disabled>Sign in with GitHub</button>
+      </div>
+      <noscript>Enable JavaScript to sign in.</noscript>
+    </div>
   </article>
 </main>
 <div id="workspace" hidden>
-<header><div class="wrap top">
-  <a class="logo" href="#handhelds"><img alt="" src="https://tinythumbs.blog/assets/tiny.svg" width="41" height="41"><span>Tiny<b>Thumbs</b></span></a>
-  <nav></nav>
-  <div class="account-tools"><div class="tools"></div><div id="account"></div></div>
-</div></header>
-<div class="publish-status" role="status"><span>SirTinythumbs · Editing the public catalog</span><b>Contacting GitHub…</b></div>
-<main id="main"><div class="wrap loading" role="status">Loading handhelds…</div></main>
-<footer><div class="wrap"><span>TinyThumbs</span> <span id="fresh"></span><a href="#sources">Sources</a></div></footer>
-<div id="tray"></div>
+  <div class="publish-status" role="status"><span>SirTinythumbs · Editing the public catalog</span><b>Contacting GitHub…</b><div id="account"></div></div>
+  <main id="main"><div class="loading" role="status">Loading catalog…</div></main>
+  <span id="fresh"></span>
+  <div id="tray"></div>
 </div>
 <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
 <div id="toast" role="status"></div>
